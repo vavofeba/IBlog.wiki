@@ -1,6 +1,7 @@
-`<p style="text-align: center;"><img src="https://i.ibb.co/h7LqbWt/ESG-Automation-and-Enterprises.jpg" alt="ESG-Automation-and-Enterprises" width="617" height="395" /></p>
+`<p>`</p>
+<p style="text-align: center;"><img src="https://i.ibb.co/h7LqbWt/ESG-Automation-and-Enterprises.jpg" alt="ESG-Automation-and-Enterprises" width="617" height="395" /></p>
 <p>Environmental, sustainability, and governance practices are essential factors in today&rsquo;s corporate world. It is so because the investors today focus on businesses that are more responsive to the global climate. Besides, the consumers are also more welcoming to such businesses.</p>
-<p>Keeping the<span style="color: #3366ff;"> <a style="color: #3366ff;" href="https://insights.diligent.com/ESG">importance of ESG</a></span> data in mind, corporate managers and executives are focused on enhancing the accuracy and timeliness of <strong>ESG</strong> data records. For this, they are using automation. So let us study the subject in detail to have a clearer picture. <br /> <br /> Need for ESG Automation</p>
+<p>Keeping the importance of ESG data in mind, corporate managers and executives are focused on enhancing the accuracy and timeliness of <strong>ESG</strong> data records. For this, they are using automation. So let us study the subject in detail to have a clearer picture. <br /> <br /> Need for ESG Automation</p>
 <p>The use of different techniques and evaluation systems has challenged the implementation of ESG approaches. Without consolidation and data consistency, the ESG sector risks growing in fragmented ways and failing to meet corporate accountability requirements.</p>
 <p>In most cases, businesses must create their system by combining existing frameworks to meet particular goals. In addition, given the organization's size, companies must ensure that whatever structure is used covers all of the goals and objectives.</p>
 <h2>How to Automate ESG in a Company</h2>
